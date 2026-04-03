@@ -1,0 +1,2 @@
+# Project-5---Information-Gathering-Automation-in-Cyber-Reconnaissance-Using-Recon-ng-
+Automated cybersecurity reconnaissance using Recon-ng by streamlining domain enumeration, DNS analysis, and WHOIS extraction. Integrated APIs for efficient OSINT collection, stored and correlated data to identify attack surfaces, and followed ethical hacking practices to deliver accurate, actionable security insights.
